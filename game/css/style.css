@@ -1,0 +1,27 @@
+/* Kura, the Walking City — page shell around the painted canvas */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #173f4d; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #2e7d8c 0%, #173f4d 58%, #0e2b36 100%);
+}
+#stage-wrap { width: min(1280px, 100vw); padding: 10px; }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px #f2c14e;
+  cursor: pointer;
+  background: #f7b267;
+}
+#fallback-note {
+  color: #ffe9bd;
+  text-align: center;
+  font-size: 15px;
+  margin: 10px 4px 2px;
+}
